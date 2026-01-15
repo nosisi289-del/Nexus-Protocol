@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Private Briefing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=JetBrains+Mono:wght@400&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .mono { font-family: 'JetBrains Mono', monospace; }
+
+        .status-pulse {
+            width: 8px;
+            height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 10px #22c55e;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.4; }
+            50% { opacity: 1; }
+            100% { opacity: 0.4; }
+        }
+
+        .scroll-reveal {
+            animation: reveal 1s ease-out;
+        }
+
+        @keyframes reveal {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="selection:bg-white selection:text-black">
+
+    <!-- TOP BAR -->
+    <nav class="border-b border-zinc-900 p-6 flex justify-between items-center bg-black/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full border border-white flex items-center justify-center text-[10px] font-bold">N</div>
+            <span class="text-[10px] tracking-[0.4em] uppercase font-light text-zinc-400">Nexus Protocol</span>
+        </div>
+        <div class="flex items-center gap-3">
+            <span class="status-pulse"></span>
+            <span class="mono text-[8px] uppercase tracking-widest text-zinc-500">System: Live</span>
+        </div>
+    </nav>
+
+    <main class="max-w-xl mx-auto px-6 py-20">
+        
+        <!-- HEADER SECTION -->
+        <header class="mb-24 scroll-reveal">
+            <div class="mono text-[10px] text-zinc-600 mb-4 uppercase tracking-[0.3em]">Confidential Intelligence Briefing</div>
+            <h1 class="text-6xl font-bold tracking-tighter leading-none mb-8">
+                ENGINEERED <br>
+                <span class="text-zinc-700 underline decoration-zinc-800 underline-offset-8">ACQUISITION.</span>
+            </h1>
+            <p class="text-lg text-zinc-400 font-light leading-relaxed">
+                Nexus eliminates volume-based failure. We deploy <span class="text-white italic">Signal Pipelines</span> to capture intent before it becomes public market noise.
+            </p>
+        </header>
+
+        <!-- THE LOGIC -->
+        <section class="mb-32 scroll-reveal" style="animation-delay: 0.2s;">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="mono text-[10px] text-zinc-600">01</span>
+                <div class="h-px flex-1 bg-zinc-900"></div>
+                <h2 class="text-xs uppercase tracking-[0.3em] font-bold">The Intent Logic</h2>
+            </div>
+            
+            <p class="text-zinc-500 text-sm leading-relaxed mb-10">
+                Traditional outreach relies on <span class="text-white font-medium italic">Volume & Luck</span>. We focus on <span class="text-white font-medium italic">Signal</span>. We identify leadership shifts, tech-stack expansions, and hiring anomalies to inject your offer at the peak of prospect need.
+            </p>
+        </section>
+
+        <!-- THE ARCHITECTURE -->
+        <section class="mb-32 scroll-reveal" style="animation-delay: 0.4s;">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="mono text-[10px] text-zinc-600">02</span>
+                <div class="h-px flex-1 bg-zinc-900"></div>
+                <h2 class="text-xs uppercase tracking-[0.3em] font-bold">The Infrastructure</h2>
+            </div>
+
+            <div class="space-y-8">
+                <div class="group border-l border-zinc-800 pl-6 py-2 hover:border-white transition-colors">
+                    <h4 class="text-lg font-bold mb-2">Extraction Pipeline</h4>
+                    <p class="text-zinc-500 text-xs leading-relaxed">Proprietary scraper architecture designed to monitor 40+ signals. Pure intent acquisition without shared lists.</p>
+                </div>
+                <div class="group border-l border-zinc-800 pl-6 py-2 hover:border-white transition-colors">
+                    <h4 class="text-lg font-bold mb-2">NLP Contextualization</h4>
+                    <p class="text-zinc-500 text-xs leading-relaxed">Natural Language Processing maps signals to high-fidelity icebreakers, referencing real-time business context.</p>
+                </div>
+                <div class="group border-l border-zinc-800 pl-6 py-2 hover:border-white transition-colors">
+                    <h4 class="text-lg font-bold mb-2">Asynchronous Ops</h4>
+                    <p class="text-zinc-500 text-xs leading-relaxed">Isolation via mirror domains and IP stacks. We filter interest under a professional Growth Ops alias.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE DEPLOYMENT -->
+        <section class="bg-white text-black p-10 rounded-[2.5rem] scroll-reveal shadow-2xl" style="animation-delay: 0.6s;">
+            <h2 class="text-4xl font-bold tracking-tighter mb-4 leading-none text-black">Initialize <br>Deployment.</h2>
+            <p class="text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-10">Phase 1: Technical Stack Onboarding</p>
+            
+            <div class="space-y-4 mb-12">
+                <div class="flex items-center gap-3 text-xs font-bold">
+                    <div class="w-1.5 h-1.5 bg-black rounded-full"></div> 3 Mirror Domains & Email Stacks
+                </div>
+                <div class="flex items-center gap-3 text-xs font-bold">
+                    <div class="w-1.5 h-1.5 bg-black rounded-full"></div> Custom Signal Logic Mapping
+                </div>
+                <div class="flex items-center gap-3 text-xs font-bold">
+                    <div class="w-1.5 h-1.5 bg-black rounded-full"></div> CRM / Calendar Integration
+                </div>
+                <div class="flex items-center gap-3 text-xs font-bold">
+                    <div class="w-1.5 h-1.5 bg-black rounded-full"></div> 100% Data Ownership
+                </div>
+            </div>
+
+            <div class="border-t border-zinc-100 pt-8 mb-8 flex justify-between items-end">
+                <div>
+                    <div class="text-[8px] uppercase font-bold text-zinc-400 tracking-widest">Initialization Fee</div>
+                    <div class="text-5xl font-bold tracking-tighter text-black">$1,500.00</div>
+                </div>
+            </div>
+
+            <!-- BOTÓN DE WHOP -->
+            <a href="https://whop.com/checkout/plan_XXXXXX" class="block w-full bg-black text-white text-center py-6 rounded-2xl font-bold text-sm tracking-[0.2em] uppercase hover:bg-zinc-800 transition-colors">
+                Initialize Protocol
+            </a>
+
+            <p class="text-center text-[7px] mt-6 text-zinc-400 font-bold uppercase tracking-widest">
+                Limited to 2 deployments remaining for January.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="p-12 border-t border-zinc-900 text-center opacity-50">
+        <div class="mono text-[8px] text-zinc-700 uppercase tracking-[0.5em]">Nexus Acquisition Protocol &copy; 2026</div>
+    </footer>
+
+</body>
+</html>
+
